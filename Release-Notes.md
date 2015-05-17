@@ -117,7 +117,7 @@ Breaking changes:
 
 - Removed `bool CanHandleTrigger(TTrigger trigger)` from it IAwaitableStateMachine. Has been replaced by the async version.
 
-######vNext
+######v6.0.1
 
 - Complete rewrite, removed a lot of code duplication, and restructured.
 
