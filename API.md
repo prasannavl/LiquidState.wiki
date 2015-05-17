@@ -1,5 +1,3 @@
-**APIs:**
-
 **IStateMachineCore:**
 ```c#
 public interface IStateMachineCore<TState, TTrigger>
