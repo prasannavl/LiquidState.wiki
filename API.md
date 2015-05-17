@@ -13,7 +13,8 @@ public interface IStateMachineCore<TState, TTrigger>
     event Action<TriggerStateEventArgs<TState, TTrigger>> UnhandledTrigger;
     event Action<TransitionEventArgs<TState, TTrigger>> InvalidState;
     event Action<TransitionEventArgs<TState, TTrigger>> TransitionStarted;
-    event Action<TransitionExecutedEventArgs<TState, TTrigger>> TransitionExecuted;
+    event Action<TransitionExecutedEventArgs<TState, TTrigger>>
+                                                       TransitionExecuted;
 }
 ```
 
