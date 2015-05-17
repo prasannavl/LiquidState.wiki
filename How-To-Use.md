@@ -31,7 +31,9 @@ var config = StateMachineFactory.CreateAwaitableConfiguration<State, Trigger>();
         .OnEntry(() => Console.WriteLine("OnEntry of Ringing"))
         .OnExit(() => Console.WriteLine("OnExit of Ringing"))
         .Permit(connectTriggerWithParameter, State.Connected,
-                name => { Console.WriteLine("Attempting to connect to {0}", name); })
+                name => { 
+                 Console.WriteLine("Attempting to connect to {0}", name);
+                })
         .Permit(Trigger.Talk, State.Talking,
                 () => { Console.WriteLine("Attempting to talk"); });
 ```
