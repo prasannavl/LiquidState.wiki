@@ -1,5 +1,3 @@
-**Available State Machines:**
-
 * **Both Synchronous and Awaitable\* :**
 
     - **RawStateMachine** - Directly, raw state machines. No protective abstractions or overheads. Typically used as a base for other machines.
