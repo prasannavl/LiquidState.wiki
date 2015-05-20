@@ -14,7 +14,7 @@ var config = StateMachineFactory.CreateAwaitableConfiguration<State, Trigger>();
 
 **Step 2:** Setup the machine configurations using the fluent API.
 
-```
+```c#
     config.ForState(State.Off)
         .OnEntry(() => Console.WriteLine("OnEntry of Off"))
         .OnExit(() => Console.WriteLine("OnExit of Off"))
