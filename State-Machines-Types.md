@@ -5,7 +5,7 @@
 
 * **Synchronous:**
 
-    - **BlockingStateMachine** - Synchronized using Monitor and blocks until all of the requests are completed one by one. Order is not guareented due to the nature of locks.
+    - **BlockingStateMachine** - Synchronized using Monitor and blocks until all of the requests are completed one by one. Order is not guareented, when parallel triggers are fired due to the nature of locks.
 
 * **Awaitable:**
 
