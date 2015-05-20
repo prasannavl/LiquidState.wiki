@@ -1,7 +1,7 @@
 * **Both Synchronous and Awaitable\* :**
 
     - **RawStateMachine** - Directly, raw state machines. No protective abstractions or overheads. Typically used as a base for other machines.
-    - **GuardedStateMachine** - Lock-free protection over raw state machine. Minimal statemachine for independant usage.
+    - **GuardedStateMachine** - Lock-free protection over raw state machine. Minimal statemachine for independent usage.
 
 * **Synchronous:**
 
