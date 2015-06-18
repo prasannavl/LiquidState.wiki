@@ -124,3 +124,14 @@ Breaking changes:
 Breaking changes: 
 
 - Everthing other than the MoveToState*, Fire* and configuration methods. 
+
+######v7.0.0
+
+- New `Diagnostics` API, for examination of current state, and possible trigger that could be handled.
+- `PermitDynamic` now takes a func that returns `DynamicState<TState>` struct, instead of `TState` - `DynamicState.Create` and `DynamicState.NoTransition` helpers can be used to easily create them. 
+- Numerous internal changes, and refactoring.
+- Bugfix: Machine continues with execution on InvalidState.
+
+Breaking changes:
+
+- `CurrentPermittedStates` moved into `Diagnostics`.
