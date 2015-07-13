@@ -63,7 +63,7 @@ await machine.FireAsync(Trigger.On);
 ```c#
 machine.MoveToState(State.Ringing);
 ``` 
-Or its async variants.
+Or its async variant.
 
 
 * To use parameterized triggers, have a look at the example [here](https://github.com/prasannavl/LiquidState/wiki/Examples).
