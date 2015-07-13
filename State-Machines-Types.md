@@ -1,5 +1,5 @@
 * **Common Roots:**
-    - **AbstractStateMachineCore** - All machines derive from this. This mostly just provides the common boiler plates.
+    - **AbstractStateMachineCore** - All machines derive from this. This mostly just provide the common boiler plates.
 
 * **Synchronous:**
     - **RawStateMachine** - Direct, fully functional raw state machine. No protective abstractions or overheads. Typically only used as a base for other machines.
