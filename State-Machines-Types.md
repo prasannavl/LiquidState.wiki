@@ -1,4 +1,4 @@
-** Base Abstraction: **
+* **Base Abstraction: **
     - **AbstractStateMachineCore** - All machines derive from this. This mostly just provides the common boiler plates.
 
 * **Synchronous:**
