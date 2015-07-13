@@ -44,10 +44,11 @@ var config = StateMachineFactory.CreateAwaitableConfiguration<State, Trigger>();
 var machine = StateMachineFactory.Create(State.Ringing, config);
 ```
 
-**Use them!**
+**Step 4:** Use them!
 
-Using triggers:
+* Using triggers:
 
+>
 ```c#
 machine.Fire(Trigger.On);
 ```
@@ -56,12 +57,13 @@ or
 await machine.FireAsync(Trigger.On);
 ```
 
-Using direct states:
+* Using direct states:
 
+>
 ```c#
 machine.MoveToState(State.Ringing);
 ``` 
-
 Or its async variants.
 
-To use parameterized triggers, have a look at the example [here](https://github.com/prasannavl/LiquidState/wiki/Examples).
+
+* To use parameterized triggers, have a look at the example [here](https://github.com/prasannavl/LiquidState/wiki/Examples).
