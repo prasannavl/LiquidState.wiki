@@ -2,7 +2,6 @@
 ```c#
 public interface IStateMachineCore<TState, TTrigger>
 {
-    IEnumerable<TTrigger> CurrentPermittedTriggers { get; }
     TState CurrentState { get; }
     bool IsEnabled { get; }
     void Pause();
@@ -20,29 +19,32 @@ public interface IStateMachineCore<TState, TTrigger>
 **Synchronous:**
 
 ```c#
-public interface IStateMachine<TState, TTrigger> :
-    IStateMachineCore<TState, TTrigger>
-{
-    void Fire<TArgument>(
-        ParameterizedTrigger<TTrigger, TArgument> parameterizedTrigger, 
-        TArgument argument);
-    void Fire(TTrigger trigger);
-    void MoveToState(TState state, 
-        StateTransitionOption option = StateTransitionOption.Default);
-}
+    public interface IStateMachine<TState, TTrigger> 
+           : IStateMachineCore<TState, TTrigger>
+    {
+        IStateMachineDiagnostics<TState, TTrigger> Diagnostics { get; }
+        void Fire<TArgument>(
+                ParameterizedTrigger<TTrigger, TArgument> parameterizedTrigger, TArgument argument);
+        void Fire(TTrigger trigger);
+        void MoveToState(TState state, 
+                StateTransitionOption option = StateTransitionOption.Default);
+    }
 ```
 
 **Awaitable:**
 
 ```c#
-public interface IStateMachine<TState, TTrigger> : 
-    IStateMachineCore<TState, TTrigger>
-{
-    Task FireAsync<TArgument>(
-        ParameterizedTrigger<TTrigger, TArgument> parameterizedTrigger,
-        TArgument argument);
-    Task FireAsync(TTrigger trigger);
-    Task MoveToStateAsync(TState state, 
-        StateTransitionOption option = StateTransitionOption.Default);
-}
+    public interface IAwaitableStateMachine<TState, TTrigger> 
+           : IStateMachineCore<TState, TTrigger>
+    {
+        IAwaitableStateMachineDiagnostics<TState, TTrigger> Diagnostics { get; }
+
+        Task FireAsync<TArgument>(
+                ParameterizedTrigger<TTrigger, TArgument> parameterizedTrigger,
+            TArgument argument);
+
+        Task FireAsync(TTrigger trigger);
+        Task MoveToStateAsync(TState state, 
+                StateTransitionOption option = StateTransitionOption.Default);
+    }
 ```
