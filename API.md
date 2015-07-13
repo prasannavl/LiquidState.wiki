@@ -23,8 +23,10 @@ public interface IStateMachineCore<TState, TTrigger>
            : IStateMachineCore<TState, TTrigger>
     {
         IStateMachineDiagnostics<TState, TTrigger> Diagnostics { get; }
+
         void Fire<TArgument>(
-                ParameterizedTrigger<TTrigger, TArgument> parameterizedTrigger, TArgument argument);
+                ParameterizedTrigger<TTrigger, TArgument> parameterizedTrigger, 
+                TArgument argument);
         void Fire(TTrigger trigger);
         void MoveToState(TState state, 
                 StateTransitionOption option = StateTransitionOption.Default);
@@ -41,8 +43,7 @@ public interface IStateMachineCore<TState, TTrigger>
 
         Task FireAsync<TArgument>(
                 ParameterizedTrigger<TTrigger, TArgument> parameterizedTrigger,
-            TArgument argument);
-
+                TArgument argument);
         Task FireAsync(TTrigger trigger);
         Task MoveToStateAsync(TState state, 
                 StateTransitionOption option = StateTransitionOption.Default);
