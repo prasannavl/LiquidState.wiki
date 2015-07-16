@@ -135,3 +135,8 @@ Breaking changes:
 Breaking changes:
 
 - `CurrentPermittedStates` moved into `Diagnostics`.
+
+######v7.1.0-pre
+
+- Introduce `Transition<TState, TTrigger>` object
+- All synchronous state machine configurations now have an extra overload that take the transition object.
