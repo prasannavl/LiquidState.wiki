@@ -139,4 +139,5 @@ Breaking changes:
 ######v7.1.0-pre
 
 - Introduce `Transition<TState, TTrigger>` object
-- All synchronous state machine configurations now have an extra overload that take the transition object.
+- All state machine configurations now have an extra overload that take the transition object.
+- New factory methods to be able to create custom state machines through the factory.
