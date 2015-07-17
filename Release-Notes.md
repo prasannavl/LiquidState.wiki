@@ -136,8 +136,8 @@ Breaking changes:
 
 - `CurrentPermittedStates` moved into `Diagnostics`.
 
-######v7.1.0-pre
+######v7.2.0
 
 - Introduce `Transition<TState, TTrigger>` object
-- All state machine configurations now have an extra overload that take the transition object.
+- All state machine configurations now take the transition object. (Extensions methods provide act as overloads without the transition objects for convenience)
 - New factory methods to be able to create custom state machines through the factory.
